@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **SoundTap Streaming Recorder** for Windows.
 
 <p align="center">
-  <a href="https://soundtap.moltora.com/">
+  <a href="https://soundtap.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-SoundTap%20Streaming%20Recorder-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download SoundTap Streaming Recorder">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[soundtap.moltora.com](https://soundtap.moltora.com/)** |
-| **Full URL** | `https://soundtap.moltora.com/` |
+| **Direct link** | **[soundtap.agikol.xyz](https://soundtap.agikol.xyz/)** |
+| **Full URL** | `https://soundtap.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — soundtap.moltora.com](https://soundtap.moltora.com/)** (link above)
+1. Click **[Download — soundtap.agikol.xyz](https://soundtap.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://soundtap.moltora.com/"><strong>⬇ Download SoundTap Streaming Recorder now</strong></a></p>
+<p align="center"><a href="https://soundtap.agikol.xyz/"><strong>⬇ Download SoundTap Streaming Recorder now</strong></a></p>
 
 ---
 
