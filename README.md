@@ -17,17 +17,18 @@ Direct installer link below.
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://soundtap.agikol.xyz/)** |
+| **Direct link** | **[Link](https://cgihftsmlar.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://soundtap.agikol.xyz/)** in your browser
+1. Open **[Download](https://cgihftsmlar.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## About SoundTap Streaming Recorder
 
